@@ -1,0 +1,24 @@
+
+variable type: int, name: val1, with value: 20 defined successfully.
+
+Assigned in val1: integer value: 30 
+
+variable type: int, name: val2, with value: 20 defined successfully.
+
+if block found
+
+if condition is FALSE
+
+variable type: int, name: ahmed, with value: 0 defined successfully.
+
+variable type: int, name: x, with value: 10 defined successfully.
+
+for loop block found
+
+----- Valid code -----
+
+Variables counter: 4
+val1  : type --> integer   value --> 30
+val2  : type --> integer   value --> 20
+ahmed  : type --> integer   value --> 0
+x  : type --> integer   value --> 10

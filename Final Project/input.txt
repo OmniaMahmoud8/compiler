@@ -1,0 +1,9 @@
+  int val1 = 20;
+  val1 = 30;
+  if(3>4):
+    int val2 = 20;
+  end
+
+  for(int ahmed = 0; ahmed < 1; ahmed++;){
+    int x = 10;
+  }
